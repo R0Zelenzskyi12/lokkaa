@@ -1,6 +1,6 @@
-# Versa Hospitality - OHIP GraphQL System
+# Hospitality - OHIP GraphQL System
 
-## 🏨 Oracle Hospitality Integration Platform GraphQL Interface
+## Oracle Hospitality Integration Platform GraphQL Interface
 
 A modern web application for hotel reservation management using GraphQL, featuring:
 
